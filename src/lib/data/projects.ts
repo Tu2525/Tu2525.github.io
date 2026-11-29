@@ -44,7 +44,7 @@ export const projects: Project[] = [
 		year: 2026,
 		categories: ['systems'],
 		context: 'Open source contribution',
-		status: '6 PRs merged',
+		status: '9 PRs merged',
 		stack: ['Rust', 'GPUI', 'librespot', 'Spotify Connect'],
 		summary:
 			"Nine merged pull requests to Sonora, a native music streaming client built with Rust and GPUI (3k+ stars), plus a merged right-to-left text fix in its gpui fork and an upstream fix in librespot that the Connect work depended on.",
