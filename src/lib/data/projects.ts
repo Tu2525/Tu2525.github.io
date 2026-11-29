@@ -47,7 +47,7 @@ export const projects: Project[] = [
 		status: '6 PRs merged',
 		stack: ['Rust', 'GPUI', 'librespot', 'Spotify Connect'],
 		summary:
-			"Six merged pull requests to Sonora, a native music streaming client built with Rust and GPUI (2.5k+ stars), plus a merged right-to-left text fix in its gpui fork and an upstream fix in librespot that the Connect work depended on.",
+			"Nine merged pull requests to Sonora, a native music streaming client built with Rust and GPUI (3k+ stars), plus a merged right-to-left text fix in its gpui fork and an upstream fix in librespot that the Connect work depended on.",
 		highlights: [
 			'Sonora shows up as a Spotify Connect device: a phone can start, pause, skip, seek and set the volume, and Sonora can hand playback to and from other devices (+2.9k lines, #895)',
 			"Join, start and share Spotify Jams from the devices menu, with a QR code, participant list and a strip above the player bar (#934)",

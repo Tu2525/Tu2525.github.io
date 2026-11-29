@@ -54,7 +54,7 @@
 	const stats = [
 		{ value: '1st', label: 'Leaders of Tomorrow hackathon' },
 		{ value: '1st', label: 'YLF Hackathon 2026' },
-		{ value: '6', label: 'internships across backend, mobile and data' },
+		{ value: '5', label: 'internships across backend, mobile and data' },
 		{ value: '15+', label: 'students taught ML and Flutter' }
 	];
 
@@ -73,7 +73,7 @@
 
 	// Under 160 characters so search results do not cut it off.
 	const description =
-		'Software engineer in Cairo: backend, Flutter and applied ML. Six internships, two hackathon placings. Graduating Jan 2027, open to remote roles.';
+		'Software engineer in Cairo: backend, Flutter and applied ML. Five internships, two hackathon placings. Graduating Jan 2027, open to remote roles.';
 	const jsonLd = JSON.stringify({
 		'@context': 'https://schema.org',
 		'@type': 'Person',

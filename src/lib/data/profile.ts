@@ -29,7 +29,7 @@ export const experience: Role[] = [
 		end: 'Present',
 		place: 'Remote · Open source',
 		bullets: [
-			'Six merged PRs to a native Rust music client (2.5k+ stars): Spotify Connect (+2.9k lines), Jams, and right-to-left text support',
+			'Nine merged PRs to a native Rust music client (3k+ stars): Spotify Connect (+2.9k lines), Jams, and right-to-left text support',
 			'Fixed a librespot bug that dropped plain-JSON dealer messages, which had hidden Liked Songs updates',
 			'Kept Connect behind a provider-neutral trait so the rest of the app never touches Spotify directly'
 		],
