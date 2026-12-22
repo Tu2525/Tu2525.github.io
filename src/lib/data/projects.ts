@@ -79,6 +79,22 @@ export const projects: Project[] = [
 		]
 	},
 	{
+		slug: 'deeptree',
+		title: 'DeepTree',
+		tagline: 'Parallel DeepSeek agents for Claude Code, each in its own git worktree',
+		year: 2026,
+		categories: ['ai'],
+		stack: ['TypeScript', 'Claude Code plugin', 'DeepSeek API', 'git worktrees'],
+		summary:
+			'Claude hands DeepSeek a self-contained task, DeepSeek works in a private worktree and branch, and Claude reviews the diff. Many agents can edit files and run commands at once without stepping on each other.',
+		highlights: [
+			'One worktree and branch per call, with file paths and Bash redirected into it',
+			'Changes come back staged, not committed, with the path and a diff stat to review',
+			'Agents can search, read, edit, write, run Bash and use the web'
+		],
+		code: { status: 'public', url: 'https://github.com/Tu2525/DeepTree' }
+	},
+	{
 		slug: 'geminiclaude',
 		title: 'GeminiClaude',
 		tagline: 'Claude Code plugin that hands routine work to Gemini models',
@@ -345,7 +361,7 @@ export const projects: Project[] = [
 		status: 'Released',
 		stack: ['Rust', 'Win32 API', 'egui', 'WinHTTP', 'GitHub Actions'],
 		summary:
-			'Draws a custom crosshair in a transparent, click-through window over any game, without touching the game process. One 7 MB exe that idles at a few MB of RAM in the tray.',
+			'Draws a custom crosshair in a transparent, click-through window over any game, without touching the game process. One 11 MB exe that idles at a few MB of RAM in the tray.',
 		highlights: [
 			'Zero idle cost: redraws only on change, and focus events arrive through SetWinEventHook, so nothing polls',
 			'Per-game presets, a 64×64 pixel canvas, custom images, and hide or swap while aiming',
@@ -375,6 +391,29 @@ export const projects: Project[] = [
 				]
 			}
 		]
+	},
+	{
+		slug: 'literay',
+		title: 'LiteRay',
+		tagline: 'Android port and latency fix for a lightweight VPN client',
+		year: 2026,
+		categories: ['mobile', 'systems'],
+		context: 'Open source contribution',
+		status: 'Android port in review',
+		stack: ['Go', 'Kotlin', 'Jetpack Compose', 'sing-box', 'GitHub Actions'],
+		summary:
+			'LiteRay is a Windows client for sing-box share links with per-app split tunneling. I opened a pull request that brings it to Android, and had a latency-test fix merged.',
+		highlights: [
+			'Compose Android app with a server editor and usage tracking (open pull request, #2)',
+			'CI workflows that build, test and release both the Windows and Android versions (same pull request)',
+			'Latency test now times a connection to the server itself instead of a request to Google through it (merged, #1)'
+		],
+		team: 'Open source, maintained by abdulrahman-a-dev',
+		code: {
+			status: 'public',
+			url: 'https://github.com/abdulrahman-a-dev/LiteRay',
+			label: 'LiteRay repo'
+		}
 	},
 	{
 		slug: 'musebridge',

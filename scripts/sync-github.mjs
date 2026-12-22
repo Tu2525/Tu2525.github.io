@@ -14,7 +14,7 @@ const data = existsSync(out) ? JSON.parse(readFileSync(out, 'utf8')) : {};
 const found = [...src.matchAll(/slug: '([^']+)'(?:(?!slug: ')[\s\S])*?github\.com\/([\w.-]+\/[\w.-]+)'/g)];
 
 for (const [, slug, repo] of found) {
-	if (repo.startsWith('sonorahq/')) continue; // upstream README isn't mine
+	if (/^(sonorahq|abdulrahman-a-dev)\//.test(repo)) continue; // upstream README isn't mine
 	try {
 		const r = await get(`${repo}/readme`, 'application/vnd.github.html+json');
 		if (!r.ok) {
